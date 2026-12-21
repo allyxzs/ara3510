@@ -1,0 +1,33 @@
+{
+ "n": 3510,
+ "name": "Shutter Speed & Motion Shoot Planner",
+ "function": "plans a motion frames session: total time with buffer, frames per setup and shooting pace",
+ "palette": "#fb7185",
+ "layout": "bench",
+ "port": 35100,
+ "defaults": [
+  200.0,
+  6.0,
+  6.0,
+  15.0
+ ],
+ "result": [
+  41.4,
+  33.33,
+  5.4,
+  289.86
+ ],
+ "inputs": [
+  "Frames planned",
+  "Setups / scenes",
+  "Minutes per setup",
+  "Buffer (%)"
+ ],
+ "outputs": [
+  "Session minutes (with buffer)",
+  "Frames per setup",
+  "Buffer minutes",
+  "Frames per hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"18\" y=\"30\" width=\"84\" height=\"60\" rx=\"10\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"8\"/><path d=\"M30 90 L62 30 M58 90 L90 30\" stroke=\"#fb7185\" stroke-width=\"7\"/></svg>"
+}
